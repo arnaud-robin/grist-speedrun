@@ -1,0 +1,20 @@
+{
+  "name": "grist-speedrun",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Grist keyboard speedrun: learn Grist shortcuts and formulas against the clock, in the real Grist.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "npx -y http-server out/site -p 8000 -s -c-1",
+    "test": "node tests/play.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "1.58",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "grist-static": "0.1.6"
+  }
+}
